@@ -1,0 +1,14 @@
+newmtl copperMetal
+Kd 0.75 0.42 0.2
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl copperMark
+Kd 0.44999999999999996 0.252 0.12
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+

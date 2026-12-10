@@ -1,0 +1,14 @@
+newmtl goldMetal
+Kd 1.0 0.8 0.1
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl goldMark
+Kd 0.6 0.48 0.06
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
